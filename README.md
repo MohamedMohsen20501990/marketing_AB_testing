@@ -72,4 +72,4 @@ If you keep the dataset in `data/`, update the path in the notebook's loading ce
 
 ## Tools
 
-Python, pandas, NumPy, SciPy, statsmodels, matplotlib, seaborn
+Python, pandas, NumPy, SciPy, statsmodels, matplotlib
